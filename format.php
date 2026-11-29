@@ -7,7 +7,7 @@ $t = microtime(true);
 
 $previousDirectory = getcwd();
 chdir(__DIR__);
-require_once('headerDB.inc.php');
+require_once('config.php');
 if ($previousDirectory !== false) {
     chdir($previousDirectory);
 }

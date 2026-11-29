@@ -42,6 +42,7 @@ if ($values['itemId']) { // editing an item
     $values['dateCompleted'] = null;
     $values['dateCreated'] = ($values['isTrade'] == 'y') ? date("Y-m-d") : null;
     $values['repeat'] = null;
+    $values['suppressIsDeadline'] = 'n';
     $values['suppressUntil'] = null;
     $values['type'] = $_GET['type'];
     $values['isSomeday'] = (isset($_GET['someday']) &&  $_GET['someday'] == 'true') ? 'y' : 'n';

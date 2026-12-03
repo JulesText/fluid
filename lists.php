@@ -99,7 +99,7 @@ foreach ((array) $vres as $visn) {
 // sort order for lists
 function sortBys($a, $b)
 {
-    return $a['sortBy'] - $b['sortBy'];
+    return (int) $a['sortBy'] <=> (int) $b['sortBy'];
 }
 usort($listMena, 'sortBys');
 
@@ -134,7 +134,7 @@ foreach ($listMena as $l) {
             window.open(windows[i]);
             await sleep(200); // avoid windows from not opening due to server restrictions
         }
-        window.location.assign(windows[i]); // first/current window
+        window.location.assign(windows[arrayLength - 1]); // first/current window
     }
 
     display();
